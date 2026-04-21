@@ -1,0 +1,42 @@
+/* Solo Dev Inc. custom styles */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #0d0d1a, #1a3a5c) !important;
+}
+
+.hero {
+  background: linear-gradient(135deg, #eef2ff, #dce6ff);
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
+}
+
+.btn-primary {
+  background-color: #111;
+  border-color: #111;
+}
+
+.btn-primary:hover {
+  background-color: #fff;
+  border-color: #111;
+  color: #111;
+}
+
+.features {
+  background-color: #f8f9ff;
+}
+
+.features .col-md-4 {
+  padding: 1.5rem;
+  border-top: 3px solid #111;
+  transition: transform 0.2s;
+}
+
+.features .col-md-4:hover {
+  transform: translateY(-4px);
+}
